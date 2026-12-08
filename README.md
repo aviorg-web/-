@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# המאמן המתמטי לכיתה ז' — אלגברה בגישה סוקרטית
 
-# Run and deploy your AI Studio app
+מאמן מתמטיקה וירטואלי בעברית לאלגברה של כיתה ז'. הוא לא נותן את התשובה: הוא מוביל את התלמיד אליה בשאלות מנחות ובמשוב מקדם, ומשלב משחוק (נקודות ותגים) כדי לעודד התמדה.
 
-This contains everything you need to run your app locally.
+<!-- הוסף כאן צילום מסך: ![המאמן המתמטי](docs/screenshot.png) -->
 
-View your app in AI Studio: https://ai.studio/apps/drive/11pLQxjcEjCXq90MuGWq_K2KPw_aAP4XN
+## יכולות
 
-## Run Locally
+- **בחירת נושא ורמת קושי** (קל, בינוני, קשה)
+- **מסך לימוד** – הסבר שה-AI מתאים לנושא ולרמה שנבחרו
+- **תרגול בצ'אט סוקרטי** – שאלות מנחות במקום פתרון מוכן
+- **Dashboard** – ניקוד, תרגילים שנפתרו לפי נושא ורצף ימים
+- **תגים** – "אלוף הפילוג", "מאסטר המשוואות", "מלך החוקיות", "הגאון המתמיד"
 
-**Prerequisites:**  Node.js
+## נושאים
 
+- כתיבת ביטויים אלגבריים
+- כינוס איברים דומים
+- פתרון משוואות בנעלם אחד
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## טכנולוגיות
+
+React + TypeScript, Vite ו-Google Gemini (`gemini-2.5-flash`).
+
+## הרצה מקומית
+
+```bash
+npm install
+echo "GEMINI_API_KEY=your-key" > .env.local
+npm run dev
+```
+
+## מגבלות ידועות
+
+- זה אב-טיפוס: נתוני המשתמש ב-Dashboard מאותחלים בנתוני הדגמה ואינם נשמרים בין מפגשים.
+- הקריאה ל-Gemini נעשית מהדפדפן, ולכן מפתח ה-API חשוף בגרסה שנפרסת. לפריסה ציבורית צריך להעביר את הקריאה לשרת.
